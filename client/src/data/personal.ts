@@ -1,0 +1,28 @@
+export const personalInfo = {
+  name: "Kidus Surafel",
+  age: 17,
+  country: "Ethiopia",
+  title: "Full-stack Web Developer",
+  subtitle: "React, TypeScript, Django",
+  bio: "Passionate Web Developer building clean UIs & smart apps. Experienced in React & TypeScript for frontend, Django + PostgreSQL for backend, and currently learning AI & Data Analytics.",
+  email: "kidus@example.com",
+  social: {
+    github: "https://github.com/kidussurafel",
+    linkedin: "https://linkedin.com/in/kidussurafel",
+    twitter: "https://twitter.com/kidussurafel",
+  },
+  skills: [
+    { name: "React", icon: "react" },
+    { name: "TypeScript", icon: "typescript" },
+    { name: "JavaScript", icon: "javascript" },
+    { name: "Django", icon: "django" },
+    { name: "Python", icon: "python" },
+    { name: "PostgreSQL", icon: "database" },
+    { name: "HTML5", icon: "html" },
+    { name: "CSS3", icon: "css" },
+    { name: "Node.js", icon: "nodejs" },
+    { name: "Git", icon: "git" },
+    { name: "AI & ML", icon: "brain" },
+    { name: "Data Analytics", icon: "chart" },
+  ],
+};
