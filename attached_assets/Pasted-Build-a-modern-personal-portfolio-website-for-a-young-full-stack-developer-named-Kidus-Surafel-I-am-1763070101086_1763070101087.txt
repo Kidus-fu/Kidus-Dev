@@ -1,0 +1,139 @@
+Build a modern personal portfolio website for a young full-stack developer named Kidus Surafel. I am 17 years old, a passionate web developer who specializes in React, TypeScript, Django, PostgreSQL, and is currently learning AI & Data Analytics.
+
+Tech Stack Requirements
+
+React + TypeScript
+
+TailwindCSS (clean utility classes)
+
+Framer Motion (smooth, modern animations)
+
+Shadcn UI components (optional but nice)
+
+File structure must be clean and easy to update
+
+Modular components
+
+Use JSON or simple TS config files for easy editing of:
+
+Projects
+
+Certifications
+
+Client feedback
+
+Timeline / Learning journey
+
+Pages / Sections to Include:
+
+Landing Page / Hero Section
+
+Big intro with “Kidus Surafel”
+
+Subtitle: Full-stack Web Developer | React, TypeScript, Django
+
+CTA buttons: “Download CV”, “Contact Me”
+
+Motion animations for text + image
+
+Navigation Bar
+
+Sticky
+
+Smooth scroll
+
+Dark mode toggle
+
+About Me
+
+Age: 17
+
+Country: Ethiopia
+
+Short bio:
+“Passionate Web Developer building clean UIs & smart apps. Experienced in React & TypeScript for frontend, Django + PostgreSQL for backend, and currently learning AI & Data Analytics.”
+
+Skills section with icons
+
+Nice framer-motion fade/slide animations
+
+Projects Section
+
+Card grid
+
+Each card: title, description, stack icons, link, image
+
+Read from a simple /data/projects.ts file
+
+Certifications Section
+
+Use a timeline or cards
+
+Data loaded from /data/certifications.ts
+
+Client Feedback / Testimonials
+
+Carousel or cards
+
+Data from /data/testimonials.ts
+
+AI Assistant Chat Box
+
+Simple local AI chat style (frontend only or API ready)
+
+Should look like a modern chatbot UI
+
+Learning Timeline
+
+Show my learning journey from beginner to now
+
+Smooth animations
+
+Footer
+
+Social links
+
+Copyright
+
+“Made with ♥ by Kidus Surafel”
+
+Design Requirements
+
+Clean, modern, minimalistic
+
+Light + dark mode
+
+Smooth animations using Framer Motion
+
+TailwindCSS with responsive layout
+
+Consistent spacing and typography
+
+Extra Features to Add Yourself
+
+Scroll reveal animations
+
+Hover effects on all project cards
+
+Reusable SectionHeader component
+
+Smooth mobile navigation menu
+
+Deliverables
+
+Working React + Tailwind + TS project
+
+Clean folder structure:
+
+src/
+  components/
+  sections/
+  data/
+  hooks/
+  pages/
+
+
+All text/content should be editable via /data/*.ts files
+
+Goal
+Create a polished, animated, professional portfolio that highlights the skills and personality of Kidus Surafel, is easy to update, and looks great on mobile.
