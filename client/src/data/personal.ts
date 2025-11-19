@@ -5,9 +5,9 @@ export const personalInfo = {
   title: "Full-stack Web Developer",
   subtitle: "React, TypeScript, Django",
   bio: "Passionate Web Developer building clean UIs & smart apps. Experienced in React & TypeScript for frontend, Django + PostgreSQL for backend, and currently learning AI & Data Analytics.",
-  email: "kidus@example.com",
+  email: "kidussurafeldev@gmail.com",
   social: {
-    github: "https://github.com/kidussurafel",
+    github: "https://github.com/kidus-fu",
     linkedin: "https://linkedin.com/in/kidussurafel",
     twitter: "https://twitter.com/kidussurafel",
   },
@@ -22,7 +22,7 @@ export const personalInfo = {
     { name: "CSS3", icon: "css" },
     { name: "Node.js", icon: "nodejs" },
     { name: "Git", icon: "git" },
-    { name: "AI & ML", icon: "brain" },
+    { name: "Next JS", icon: "next" },
     { name: "Data Analytics", icon: "chart" },
   ],
 };

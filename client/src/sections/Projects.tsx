@@ -5,13 +5,13 @@ import { projects } from "@/data/projects";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import ecommerceImg from "@assets/generated_images/E-commerce_dashboard_project_mockup_4cc2a909.png";
-import taskManagerImg from "@assets/generated_images/Task_manager_app_mockup_a8cc6ee3.png";
+import MemoEthiopiaImg from "@assets/generated_images/MemoEthiopia.png";
+import DTUCMSImg from "@assets/generated_images/DTU-CMS.png";
 import chatAppImg from "@assets/generated_images/AI_chat_application_mockup_400a2e43.png";
 
 const projectImages: Record<string, string> = {
-  ecommerce: ecommerceImg,
-  taskmanager: taskManagerImg,
+  MemoEthiopia: MemoEthiopiaImg,
+  dtucms: DTUCMSImg,
   chatapp: chatAppImg,
 };
 

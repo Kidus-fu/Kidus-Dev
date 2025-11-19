@@ -53,8 +53,7 @@ export function About() {
             </p>
             <p className="text-base md:text-lg leading-relaxed text-muted-foreground" data-testid="text-about-description">
               I love creating web applications that solve real-world problems
-              and provide exceptional user experiences. When I'm not coding,
-              I'm exploring new technologies and contributing to open-source
+              and provide exceptional user experiences.I'm exploring new technologies and contributing to open-source
               projects.
             </p>
           </motion.div>
@@ -82,13 +81,13 @@ export function About() {
                 </div>
               </Card>
               <Card className="p-6 hover-elevate" data-testid="card-stat-projects">
-                <div className="text-4xl font-bold text-primary mb-2" data-testid="text-stat-projects">10+</div>
+                <div className="text-4xl font-bold text-primary mb-2" data-testid="text-stat-projects">6+</div>
                 <div className="text-sm text-muted-foreground">
                   Projects Built
                 </div>
               </Card>
               <Card className="p-6 hover-elevate" data-testid="card-stat-clients">
-                <div className="text-4xl font-bold text-primary mb-2" data-testid="text-stat-clients">5+</div>
+                <div className="text-4xl font-bold text-primary mb-2" data-testid="text-stat-clients">3+</div>
                 <div className="text-sm text-muted-foreground">
                   Happy Clients
                 </div>
