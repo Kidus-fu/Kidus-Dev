@@ -5,7 +5,7 @@ export const personalInfo = {
   title: "Full-stack Web Developer",
   subtitle: "React, TypeScript, Django",
   bio: "Passionate Web Developer building clean UIs & smart apps. Experienced in React & TypeScript for frontend, Django + PostgreSQL for backend, and currently learning AI & Data Analytics.",
-  email: "kidussurafeldev@gmail.com",
+  email: "kidussurafeldev@gmail.com", 
   social: {
     github: "https://github.com/kidus-fu",
     linkedin: "https://linkedin.com/in/kidussurafel",
@@ -18,6 +18,7 @@ export const personalInfo = {
     { name: "Django", icon: "django" },
     { name: "Python", icon: "python" },
     { name: "PostgreSQL", icon: "database" },
+    { name: "Sqlite3", icon: "database" },
     { name: "HTML5", icon: "html" },
     { name: "CSS3", icon: "css" },
     { name: "Node.js", icon: "nodejs" },

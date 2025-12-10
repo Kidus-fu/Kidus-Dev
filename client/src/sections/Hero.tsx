@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Download, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { personalInfo } from "@/data/personal";
-import heroImage from "@assets/generated_images/Kidus_professional_headshot_portrait_fb06737d.png";
+import heroImage from "../../public/favicon.jpg";
 
 export function Hero() {
   const scrollToContact = () => {

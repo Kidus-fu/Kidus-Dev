@@ -29,11 +29,11 @@ export const projects: Project[] = [
   },
   {
     id: "3",
-    title: "Real-Time Chat Application",
-    description: "Modern messaging platform with real-time communication, file sharing, and AI-powered chat suggestions using Django Channels and React.",
-    image: "chatapp",
+    title: "MOYA",
+    description: "Moya is a beautifully crafted personal recipe platform designed to help people collect, organize, and cook their favorite dishes with ease and inspiration. Rooted in Ethiopian culture and named after the word “moya” (meaning essence, spirit, or inner flavor), the platform celebrates the soulful connection people have with food.",
+    image: "moya",
     technologies: ["React", "Django", "WebSockets", "Redis", "AI"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://moyahome.mystrikingly.com/",
+    githubUrl: "https://github.com/Kidus-fu/Moya",
   },
 ];

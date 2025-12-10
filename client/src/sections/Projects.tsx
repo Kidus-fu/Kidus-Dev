@@ -7,12 +7,12 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import MemoEthiopiaImg from "@assets/generated_images/MemoEthiopia.png";
 import DTUCMSImg from "@assets/generated_images/DTU-CMS.png";
-import chatAppImg from "@assets/generated_images/AI_chat_application_mockup_400a2e43.png";
+import moyaImg from "@assets/generated_images/MOYA.png";
 
 const projectImages: Record<string, string> = {
   MemoEthiopia: MemoEthiopiaImg,
   dtucms: DTUCMSImg,
-  chatapp: chatAppImg,
+  moya: moyaImg,
 };
 
 export function Projects() {
